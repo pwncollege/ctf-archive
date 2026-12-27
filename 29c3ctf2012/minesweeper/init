@@ -1,0 +1,5 @@
+#!/bin/bash
+ln -s /flag /challenge/flag.txt 
+cd /challenge
+umask 077
+setsid /usr/bin/python2 /challenge/minesweeper.py &
